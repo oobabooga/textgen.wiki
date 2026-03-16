@@ -3,3 +3,5 @@
 [**Multimodal Tutorial**](https://github.com/oobabooga/text-generation-webui/wiki/Multimodal-Tutorial)
 
 [**Image Generation Tutorial**](https://github.com/oobabooga/text-generation-webui/wiki/Image-Generation-Tutorial)
+
+[**Tool Calling Tutorial**](https://github.com/oobabooga/text-generation-webui/wiki/Tool-Calling-Tutorial)
