@@ -1,28 +1,16 @@
 ## Contributing guidelines
 
-1) Please submit your changes to the `dev` branch of the repository.
-2) Lint the changes that you have made. I use the following tools:
+1) Please submit your changes to the `main` branch of the repository.
+2) Thoroughly self-test your code. Can you think of a scenario where it might not work as expected? Does it interfere with other parts of the program?
+3) Keep it simple, structured, and organized. Do not add more lines than you have to.
 
-```
-pyflakes file.py  # To check for errors
-pycodestyle file.py  # To check for style problems
-```
+### AI usage policy
 
-The following pycodestyle errors can be ignored:
-
-* E402 module level import not at top of file
-* E501 line too long
-* E722 do not use bare 'except'
-
-The remaining errors should be fixed.
-
-3) Thoroughly self-test your code. Can you think of a scenario where it might not work as expected? Does it interfere with other parts of the program?
-
-4) Keep it simple, structured, and organized. Do not add more lines than you have to.
+AI-assisted contributions are welcome. Use whatever helps you ship better code: Claude Code, Codex, Aider, Cline, etc. In particular, **running an AI review of your own PR before submitting it** is strongly encouraged and tends to catch the kinds of small issues that would otherwise require a round trip.
 
 ### Scope
 
-The main focus of this project is the Gradio UI, so you should familiarize yourself with Gradio: https://www.gradio.app/docs/interface
+The UI is built with Gradio 4. See the docs here: https://www.gradio.app/4.44.1/docs/gradio/interface
 
 <details>
 <summary>
@@ -37,7 +25,7 @@ Project structure
 gradio('history', 'character_menu', 'mode')
 ```
 
-instead of 
+instead of
 
 ```python
 [shared.gradio[k] for k in ['history', 'character_menu', 'mode']]
@@ -53,7 +41,7 @@ ui.gather_interface_values, gradio(shared.input_elements), gradio('interface_sta
 
 ```python
 {
-    'internal': [['hi', 'hey'], ['how are you?', "i'm fine, thanks!"]], 
+    'internal': [['hi', 'hey'], ['how are you?', "i'm fine, thanks!"]],
     'visible': [['hi', 'hey'], ['how are you?', "i'm fine, thanks!"]]
 }
 
@@ -64,6 +52,6 @@ Each row is in the format `[input, reply]`. `history['visible']` contains the me
 
 ### Extensions
 
-As a rule of thumb, new extensions should be submitted to https://github.com/oobabooga/text-generation-webui-extensions. **You are highly encouraged to submit your extensions to that list!**
+As a rule of thumb, new extensions should be submitted to https://github.com/oobabooga/textgen-extensions. **You are highly encouraged to submit your extensions to that list!**
 
 New built-in extensions can be accepted in cases where they would be useful to a large percentage of the user base, preferably while adding few or no additional dependencies.
